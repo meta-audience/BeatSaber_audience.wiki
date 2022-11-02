@@ -10,11 +10,11 @@
 - Notice if auto detection failed or you want install on other BeatSaber edition, you need to mannual choose your path  
 ![](https://i.imgur.com/b2FWNYW.png)
 
-- Installing...  
+- Installing...    
 ![](https://i.imgur.com/cONixFk.png)
 
 
-- Installation success!
+- Installation success!  
 ![](https://i.imgur.com/uiR7iVj.png)
 
 
