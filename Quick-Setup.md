@@ -18,11 +18,11 @@
 ![](https://i.imgur.com/uiR7iVj.png)
 
 
-## Installer FAQ
-- Installation fail - Wrong Path  
+## Installer FAQ  
+- Installation fail - Wrong Path    
     - Check your path is valid  
-![](https://i.imgur.com/IIrKaED.png)
+![](https://i.imgur.com/IIrKaED.png)  
 
-- Installation fail - BeatSaber is running
-    - Check your BeatSaber process is stopped
+- Installation fail - BeatSaber is running  
+    - Check your BeatSaber process is stopped  
 ![](https://i.imgur.com/8h5ST9m.png)
