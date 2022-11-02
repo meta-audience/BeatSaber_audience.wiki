@@ -1,16 +1,16 @@
 # audiencInstaller
 
-- Select a language
+- Select a language  
 ![](https://i.imgur.com/pVPUGWq.png)
 - Check you have already install BeatSaber and ModAssistant  
 ![](https://i.imgur.com/KxyQCsn.png)
-- Select the path that you install BeatSaber. Installer will auto detect steam/oculus library and find the path.
+- Select the path that you install BeatSaber. Installer will auto detect steam/oculus library and find the path  
 ![](https://i.imgur.com/hsN25Ss.png)
 
-- Notice if auto detection failed or you want install on other BeatSaber edition, you need to mannual choose your path.
+- Notice if auto detection failed or you want install on other BeatSaber edition, you need to mannual choose your path  
 ![](https://i.imgur.com/b2FWNYW.png)
 
-- Installing...
+- Installing...  
 ![](https://i.imgur.com/cONixFk.png)
 
 
